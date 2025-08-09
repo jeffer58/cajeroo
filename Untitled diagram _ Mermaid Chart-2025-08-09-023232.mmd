@@ -1,0 +1,11 @@
+---
+config:
+  theme: redux
+---
+flowchart TD
+    A["Defina cuanto desea retirart"] --> B["¿Monto a retirar?"]
+    B --> C["retiro"]
+    C --> D["No tiene fondos"] & E["Retiro su dinero"]
+    E --> F["As sacado dinero"]
+    A@{ shape: rounded}
+    B@{ shape: rounded}
